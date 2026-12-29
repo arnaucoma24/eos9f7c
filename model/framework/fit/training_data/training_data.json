@@ -33,7 +33,7 @@
       "data_license_basis": "paper-license",
       "confidence": "high",
       "evidence": "Supplementary Data 1, sheet IC50 (same 600 compounds and classes); paper for the cut; fit/src/01_fit_oof.py (final fit on all rows); checkpoint metadata.json (600 compounds, 245 actives); the 359 support vectors of the shipped SVC match the CheMeleon descriptors of 359 stored SMILES, with the same classes.",
-      "note": "The final model was fitted on all 600 rows; five-fold out-of-fold validation was used, so there is no separate test set. The ten compounds the paper tests afterwards are not in the file. The other 660 compounds of the library had no measurable inhibitory activity and are not training data. 13 compounds have a ratio of exactly 0.5 and are labelled 1. All 170 compounds with a PΔ6 IC50 of 1000 or 2000 uM are labelled 0. There are no repeated SMILES. Descriptors: CheMeleon (eos9o72)."
+      "note": "The final model was fitted on all 600 rows; five-fold out-of-fold validation was used, so there is no separate test set. The ten compounds the paper tests afterwards are not in the file. The other 660 compounds of the library had no measurable inhibitory activity and are not training data. 13 compounds have a ratio of exactly 0.5 and are labelled 1. All 167 compounds with a PΔ6 IC50 of about 1000 or 2000 uM are labelled 0. There are no repeated SMILES. Descriptors: CheMeleon (eos9o72)."
     }
   ],
   "migration": {
